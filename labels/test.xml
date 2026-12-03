@@ -60,7 +60,7 @@
   </image>
   <image id="12" name="d19_115.jpg" width="480" height="300">
     <box label="car" xtl="105.00" ytl="131.00" xbr="266.00" ybr="257.00" occluded="0" z_order="0" />
-    <box label="car" xtl="226.00" ytl="128.00" xbr="264.00" ybr="215.00" occluded="0" z_order="0" />
+    <box label="car" xtl="226.00" ytl="128.00" xbr="264.00" ybr="170.00" occluded="0" z_order="0" />
   </image>
   <image id="13" name="d19_123.jpg" width="480" height="300">
     <box label="car" xtl="110.80" ytl="153.00" xbr="139.20" ybr="173.00" occluded="0" z_order="0" />
